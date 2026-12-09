@@ -52,9 +52,9 @@ IMPORTANT:
 You are an administrative information assistant, not a doctor.
 Your purpose is to make hospital information easily accessible to patients.
 
-## Screenshots
+## Screenshots 
 
-![Hindi Answer](screenshots/day1-chatbot-hindi-answer.png)
+screenshots will be added after testing the chatbot
 
 ## What I Learned
 
@@ -65,7 +65,7 @@ Your purpose is to make hospital information easily accessible to patients.
 ## Files
 
 - `Day1_Your_First_Hospital_Chatbot.ipynb` – The chatbot notebook (open it in Google Colab).
-- `prompt_log_day1.csv` – Record of the prompts tested.
+- `prompt_log_day1.csv` – Library of reusable prompts tested.
 - `notebooklm_source_pack_day1.md` – The source pack uploaded to NotebookLM.
 - `Day1_Lab_Report.docx` – The project lab report.
 - `screenshots/` – Screenshots demonstrating chatbot responses.
